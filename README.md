@@ -1,16 +1,24 @@
 ## Hi there 👋
 
 <!--
-**Emihle123/Emihle123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Beautiful Soup Web Scraping Example
 
-Here are some ideas to get you started:
+This project demonstrates how to use Python and Beautiful Soup to extract information from a webpage.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+The program visits Quotes to Scrape and extracts quotes and their authors.
+
+## Requirements
+
+The program uses the following Python libraries:
+
+- requests
+- beautifulsoup4
+
+## How to run
+
+Install the required libraries:
+
+```bash
+pip install requests beautifulsoup4
+
 -->
